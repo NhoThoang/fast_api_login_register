@@ -1,0 +1,12 @@
+fastapi_auth/
+├─ app/
+│ ├─ __init__.py
+│ ├─ main.py
+│ ├─ models.py
+│ ├─ database.py
+│ ├─ schemas.py
+│ └─ crud.py
+├─ requirements.txt
+├─ Dockerfile
+├─ docker-compose.yml
+└─ .env.example
