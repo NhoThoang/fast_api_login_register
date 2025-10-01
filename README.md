@@ -1,6 +1,24 @@
 
 ---
 
+## Tree app
+fastapi_auth/
+├─ app/
+│ ├─ __init__.py
+│ ├─ main.py
+│ ├─ models.py
+│ ├─ database.py
+│ ├─ schemas.py
+│ └─ crud.py
+├─ requirements.txt
+├─ Dockerfile
+├─ docker-compose.yml
+└─ .env.example
+ 
+---
+
+---
+
 ## Hướng dẫn nhanh
 
 1. Copy project về máy (hoặc tạo folder `fastapi_auth` theo cấu trúc phía trên).
